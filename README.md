@@ -1,6 +1,8 @@
-# تلال | TILAL
+[![تلال | TILAL • اضغط للعب في المتصفح](assets/tilal-cover.jpg)](https://saudalkabir.github.io/tilal/)
 
-[العب في المتصفح](https://saudalkabir.github.io/tilal/) · [Play online](https://saudalkabir.github.io/tilal/)
+<p align="center"><strong><a href="https://saudalkabir.github.io/tilal/">العب تلال الآن · Play Tilal</a></strong></p>
+
+## تلال | TILAL
 
 تلال لعبة مكعّبات ثلاثية الأبعاد للاعب واحد بواجهة عربية وإنجليزية. استكشف الوادي، اصعد إلى الجزيرة العائمة أو ابنِ بيتك في السهل. غيّر نوع الخريطة وبذرتها لإنشاء عالم آخر. حجم العالم 192 × 192 مكعّبًا وارتفاعه 72 مكعّبًا.
 

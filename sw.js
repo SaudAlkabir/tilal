@@ -1,4 +1,4 @@
-const ROOT=self.registration.scope, PREFIX='tilal::'+ROOT+'::', CACHE=PREFIX+'b735ddb4e82a'
+const ROOT=self.registration.scope, PREFIX='tilal::'+ROOT+'::', CACHE=PREFIX+'a6e324577fee'
 const entry=new URL('index.html',ROOT).href
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE)
